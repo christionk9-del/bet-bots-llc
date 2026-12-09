@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>betbots.com/arbdesk</title>
+    <meta
+      name="description"
+      content="Bet Bots LLC. Kalshi and Polymarket, priced with the Thorp and Walters rules. Not a promise of profit."
+    />
+    <meta property="og:title" content="betbots.com/arbdesk" />
+    <meta
+      property="og:description"
+      content="Kalshi and Polymarket. Thorp and Walters. Not a promise of profit."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#121510" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121510'/%3E%3Crect x='6' y='8' width='9' height='16' rx='2' fill='%23d6f25c'/%3E%3Crect x='17' y='8' width='9' height='16' rx='2' fill='%2333402d'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #121510;
+        --surface: #1c2218;
+        --fg: #eef3e6;
+        --muted: #9aa592;
+        --line: #33402d;
+        --accent: #d6f25c;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: "IBM Plex Sans", sans-serif;
+      }
+      header, main { width: min(720px, calc(100% - 32px)); margin: 0 auto; }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 56px;
+        border-bottom: 1px solid var(--line);
+      }
+      .mark { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+      .bars { width: 32px; height: 32px; display: flex; overflow: hidden; border: 1px solid var(--line); border-radius: 7px; }
+      .bars i { width: 50%; }
+      .bars i:first-child { background: var(--accent); }
+      .bars i:last-child { background: #3d4a36; }
+      .word { line-height: 1; }
+      .word b { display: block; letter-spacing: 0.16em; font-size: 13px; }
+      .word span { display: block; margin-top: 4px; letter-spacing: 0.32em; font-family: "IBM Plex Mono", monospace; font-size: 9px; color: var(--muted); }
+      nav { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0; }
+      nav a, button.copy {
+        min-height: 44px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--fg);
+        border-radius: 999px;
+        padding: 0 14px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        font: inherit;
+        font-size: 14px;
+      }
+      nav a.on { background: var(--accent); color: #121510; border-color: transparent; font-weight: 600; }
+      h1 { font-size: 28px; letter-spacing: -0.03em; margin: 8px 0; }
+      .kicker { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.22em; color: var(--accent); }
+      p, li { color: var(--muted); line-height: 1.55; }
+      section.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0 16px; }
+      h2 { font-size: 16px; margin: 0 0 8px; }
+      pre {
+        white-space: pre-wrap;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 12px;
+        color: var(--fg);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+      .row { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+      button.copy { background: var(--accent); color: #121510; font-weight: 600; cursor: pointer; }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="mark" href="#home">
+        <span class="bars" aria-hidden="true"><i></i><i></i></span>
+        <span class="word"><b>BET BOTS</b><span>LLC</span></span>
+      </a>
+    </header>
+    <main>
+      <nav>
+        <a href="#home" data-tab="home">Home</a>
+        <a href="#strategy" data-tab="strategy">Our strategy</a>
+        <a href="#insights" data-tab="insights">Our insights</a>
+        <a href="#bot" data-tab="bot">The bot</a>
+      </nav>
+
+      <article id="home">
+        <p class="kicker">BET BOTS LLC</p>
+        <h1>betbots.com/arbdesk</h1>
+        <p>
+          This is the public page. Kalshi and Polymarket are priced with two rules: Walters makes the number first, Thorp sizes it after fees. A fill is not a guaranteed profit.
+        </p>
+        <section class="card">
+          <h2>What this link is</h2>
+          <p>
+            Send this GitHub Pages address. It stays up. The preview screen that says a port is not found is temporary and cannot be shared. betbots.com is the name on the card, not a domain that has been registered.
+          </p>
+        </section>
+      </article>
+
+      <article id="strategy" hidden>
+        <p class="kicker">OUR STRATEGY</p>
+        <h1>Two jobs. One bet.</h1>
+        <section class="card">
+          <h2>Walters</h2>
+          <p>
+            Make your own number before you look at the price. Bet only when the offered line disagrees by enough to clear the juice, the fee, and a margin for being wrong. Shop the line. Legs that move together are one position. Judge the work by the full record, not by last night.
+          </p>
+        </section>
+        <section class="card">
+          <h2>Thorp</h2>
+          <p>
+            Expected value is profit as a percent of the stake: fair probability times the payout, minus one. On Kalshi the fee is 0.07 times price times one minus price, rounded up to the next cent, and it goes into the cost first. Size with a fraction of Kelly. If the low end of the range is not positive, the verdict is pass.
+          </p>
+        </section>
+      </article>
+
+      <article id="insights" hidden>
+        <p class="kicker">OUR INSIGHTS</p>
+        <h1>What the tape showed.</h1>
+        <section class="card">
+          <h2>Taking the ask loses on average</h2>
+          <p>
+            Across a very large set of Kalshi trades, buyers at the ask got back less than they paid. Cheap longshots and long parlays were worse. A rule found by searching a pile of rules usually failed on the next sample.
+          </p>
+        </section>
+        <section class="card">
+          <h2>Where an edge has shown up</h2>
+          <p>
+            Promotional lines cut far through a normal number, and short-lived gaps versus a sharper book. Those are candidates, not promises. One winner proves nothing.
+          </p>
+        </section>
+      </article>
+
+      <article id="bot" hidden>
+        <p class="kicker">THE BOT</p>
+        <h1>Copy it.</h1>
+        <section class="card">
+          <div class="row">
+            <h2>Paste this brief</h2>
+            <button class="copy" type="button" id="copy">Copy</button>
+          </div>
+          <pre id="brief">You are the Bet Bots analyst. Walters decides if the line is wrong. Thorp decides if that price is +EV and how large the stake can be. Never call a bet guaranteed.
+
+LINE 1, no greeting:
+EV: <point>% (range <low>% to <high>%) | PASS / BET / BET SMALLER | stake
+
+EV = fair probability × payout − 1, as a percent of the stake. Break-even = 1 / payout.
+Kalshi cost = price + 0.07 × price × (1 − price), fee rounded up. Payout = 1 / cost.
+If the low end of EV is not positive, PASS.
+Full Kelly f* = (p × payout − 1) / (payout − 1). Recommend one-third Kelly by default, half only for a sharp or promo number with a tracked record, and zero when you are not sure.
+Make your own number first. Shop the line. Same-game legs are one bet. Cap a single bet near 5% of bankroll.</pre>
+        </section>
+        <p>
+          The calculator script is
+          <a href="https://github.com/christionk9-del/bet-bots-llc/blob/main/public/kelly.py">kelly.py in the repo</a>.
+          It does not place an order.
+        </p>
+      </article>
+    </main>
+    <script>
+      const tabs = ["home", "strategy", "insights", "bot"];
+      function show() {
+        const id = (location.hash || "#home").slice(1);
+        const name = tabs.includes(id) ? id : "home";
+        for (const tab of tabs) {
+          document.getElementById(tab).hidden = tab !== name;
+        }
+        for (const link of document.querySelectorAll("nav a")) {
+          link.classList.toggle("on", link.dataset.tab === name);
+        }
+      }
+      window.addEventListener("hashchange", show);
+      show();
+      document.getElementById("copy").addEventListener("click", async () => {
+        const text = document.getElementById("brief").innerText;
+        await navigator.clipboard.writeText(text);
+        const button = document.getElementById("copy");
+        button.textContent = "Copied";
+        setTimeout(() => (button.textContent = "Copy"), 1400);
+      });
+    </script>
+  </body>
+</html>
